@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ── Security headers ── -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self';
+             script-src 'self' 'wasm-unsafe-eval';
+             style-src 'self';
+             style-src-elem 'self';
+             style-src-attr 'unsafe-hashes' 'sha256-/8tuQqtnmqjMXC8O3XNfJK4BGJ4bEGMTsG0rpThIZKA=' 'sha256-14RFJkwGbm7ieGNEI3nIBQ0tRUNkT5WkL9Hhri++xvQ=' 'sha256-2T15N40OExB1Gb0aurefmI3fAzL4NHdEj3KshxZLW9U=' 'sha256-2eALca20Cgj0D93y+98vYAkHwwyPMdKs6fagysNR9Oc=' 'sha256-31r6WoVjTMgvCk8Ko6sc10lDc6Uumc4ue/ARYGyasFY=' 'sha256-3E/Uw0E1zq3lfX7k5LWhSxCKPmHiEFmxqtfdWLhQxas=' 'sha256-6rmIopL+DEgFUwx7hjQaC+D6Aa94uy3rEMm3YfJ4ndg=' 'sha256-88tWOdVnLbL6h2AygHWTtieLIYnfa1wWp/9V9CgwK8U=' 'sha256-8DrK+P8PYWzZHlav70Ot3GEvIfzCLt8w/vKjz/uJx1U=' 'sha256-916SzlUU9SehVNLxSyjgZxXLl+kuN/SObXpU/lG43mA=' 'sha256-9H47lw3Ov9TU1oBsW0UMwIWgV17s1lHP7l7rcjmQhCs=' 'sha256-9HL4vp7bq4U9RJm/Zh9RmPSGkj8jBSU/W7lwcaP944g=' 'sha256-ANdmlYjaT8Pfrsn2O9H3qn5mOKyx7Cf0WVSPVFahVJo=' 'sha256-CMro2SgEsQlqK7foW+Z0mdX+wGERpNU/AdEAGkwYBI0=' 'sha256-CuiN3jLsagsWLvMgp5UuC2Pnt7H101DYaxhEEweWymM=' 'sha256-D9S7Zh0f04Jgh/EAGnUT8M41zgnbK/dS8Tp9ouYUK14=' 'sha256-Duf2atnAuKYQJLP8weHjB4u7h1/rXqGctpxZ7QK2sds=' 'sha256-Gwtz+3QUdyuFZpxMRpO0xkdd4ETns194sZMf8WFVbwc=' 'sha256-HUwd4WwwqMsq1sLW7C0TH0Acdvy47t8X301yO6ViHzQ=' 'sha256-J8Kdpmp3ZmMTV3fgpCqVs/nOXfa3vQQwTHFvxoE93jo=' 'sha256-KzOz9pLqkQc2BQXOTgE7kyzeocZcsf3j+qX2KAWbFzw=' 'sha256-NdANUwHIGVPgNhrcqRsBFmXBdir9JrD9nGCATZqhfHI=' 'sha256-O2nMwNtMjcgEWeSKxF+QPk3NgF9LJPbwLDpVFTWaOxI=' 'sha256-Ozs2nKeU11b+qczekLhNtIs5NQlJZxaAfe06zcHsZfI=' 'sha256-PSFfmqWm0x3JQOW/Y0gUs78FlWBvY93w8ecJfnOP7To=' 'sha256-Q/BQRssVg02m9wkNG7km1GsA2FwHeKGDt+YmgdrDHuU=' 'sha256-S01oY2gmAnOlTEIg7M1aioMbiX7bykayJA7q3q9MpFI=' 'sha256-Ysc+v4ZAcq0Zp4KlEcAmOM+/hlMovyqqp50FuEXKtZo=' 'sha256-ZROFnvrF4UwN62+IaUmC7qakKZbyO/8DNscOmVl+Fng=' 'sha256-ZqUev7xGaSY7ODZnNys4P7bzoEif+9VGoFKPoPDA46M=' 'sha256-aqNNdDLnnrDOnTNdkJpYlAxKVJtLt9CtFLklmInuUAE=' 'sha256-bsbH1aZfNMhgXDG+3F+UgG1V7W1EF6FFF5LVA/vN8IQ=' 'sha256-dflelfrGwLGA2SZzuVDA0bRhb3u4TAw+dARUU1AJFcg=' 'sha256-fTOkTtT2RZeNijvkLJmUjW/uB2iuJuagNhHkNuvPG2Q=' 'sha256-g3JdLG4AGBF2Dco/JPDrbKcJXqUyg08GNvfSPehNIxk=' 'sha256-gUre8/5cRu4+Gl4zyuLDv4hQStUrXVDjWvNMpPErb/E=' 'sha256-h2ITrt6bFu19L9zOif3L7/JkndkT9unYbkSscKBGPJg=' 'sha256-i8NcK4FNQnC5hTHcB6PnFHkdrl1GdBD0+ziJWcyv+7Q=' 'sha256-l9tTZyRFV2n8HaiUbJhr2MEVlLHJVfUO46SBYgN9d7E=' 'sha256-mXJMf+J4stGoCpe96AuFtCsct7hRAR9hWRRYgGfU+yM=' 'sha256-pCCGCX44X75f01zMeiUpMN06IXiFuD9ntDjoyt/qJBQ=' 'sha256-pOAXt7DvoYTXGg+QC0ffxLrLPGqXtZ2QZ/bxuj16AyU=' 'sha256-pPAltq0w67V9zsRTw3Jye18u0rxr4kpCRdNqweqlyu8=' 'sha256-pZzPxkcEVDlC42Q0IeKJ5132oNdAZBu8IBVqaIfQWQc=' 'sha256-rWcEEwgcfEgeDEDhOpa4tZhWbZ3Jmq4oFTtjebmKzjA=' 'sha256-roZlFggzRipLUkNpyE8od9B5V5/sR5m3c5ThVSXZz8U=' 'sha256-sBRRLrTxU20wVB29UgJ95qEyIV8hVdPLSjm1wu98f7w=' 'sha256-tWmH28u+UOD+TwBRVCmUv4XSGLM3bwZmv5BCa9X43gw=' 'sha256-tbtDGraQOaUOdsI7kPVayKCvmi8bnSthudby01oLNo8=' 'sha256-vouW/37DH8LI5RIbwPby/kvQSaND9CId4oWQe6anXKA=' 'sha256-zlmlkSTCj6QCIgUF/eqAIpBtMrVzKLQfI5Cc3Yuh4hw=';
+             font-src 'self' data: blob:;
+             img-src 'self' data: blob:;
+             connect-src 'self';
+             worker-src 'self' blob:;
+             object-src 'none';
+             base-uri 'none';
+             form-action 'none';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="no-referrer">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <title>DWE PDF</title>
+  <link rel="icon" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#f36f2b" />
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png" />
+</head>
+<body>
+
+<!-- SVG Icon Sprite — تصميم أيقونات خاص (Dar wa Emaar) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="ico-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 10.3L12 3.3l8.5 7"/><path d="M5.5 9.3V20a1 1 0 001 1h11a1 1 0 001-1V9.3"/>
+    <path d="M9.5 21v-6.2h5V21"/>
+  </symbol>
+  <symbol id="ico-merge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 3.5h4.2L9 5.3V9a1 1 0 01-1 1H4a1 1 0 01-1-1V4.5a1 1 0 011-1z"/>
+    <path d="M14.8 3.5H19a1 1 0 011 1V9a1 1 0 01-1 1h-4a1 1 0 01-1-1V5.3l1.8-1.8z"/>
+    <path d="M7 10.5v2.3M17 10.5v2.3"/>
+    <path d="M5 21h14a1 1 0 001-1v-5.3a1 1 0 00-1-1H5a1 1 0 00-1 1V20a1 1 0 001 1z"/>
+    <path d="M9 15.6l3 2.7 3-2.7"/>
+  </symbol>
+  <symbol id="ico-split" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3h14a1 1 0 011 1v5.3a1 1 0 01-1 1H5a1 1 0 01-1-1V4a1 1 0 011-1z"/>
+    <path d="M9 8.3l3-2.7 3 2.7"/>
+    <path d="M7 13.5v-2.3M17 13.5v-2.3"/>
+    <path d="M3 15h4.2L9 16.8V20a1 1 0 01-1 1H4a1 1 0 01-1-1v-4.5a1 1 0 011-1z"/>
+    <path d="M14.8 15H19a1 1 0 011 1V20a1 1 0 01-1 1h-4a1 1 0 01-1-1v-3.2l1.8-1.8z"/>
+  </symbol>
+  <symbol id="ico-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.5 6h9a1 1 0 011 1v9a1 1 0 01-1 1h-8a1 1 0 01-1-1V9"/>
+    <path d="M4 9.7A5.7 5.7 0 0113.3 5.5"/><path d="M13.8 3.3L13.2 6l2.7.6"/>
+  </symbol>
+  <symbol id="ico-delete" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 3h7l4 4v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M14 3v4h4"/>
+    <path d="M9.3 14.3l5 5M14.3 14.3l-5 5"/>
+  </symbol>
+  <symbol id="ico-extract" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 21h7l4-4V4a1 1 0 00-1-1H7a1 1 0 00-1 1v16a1 1 0 001 1z"/><path d="M14 17v4l4-4h-4z"/>
+    <path d="M12 13V7M9.2 9.8L12 7l2.8 2.8"/>
+  </symbol>
+  <symbol id="ico-reorder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.5 6h10.5M8.5 12h10.5M8.5 18h10.5"/>
+    <circle cx="4.3" cy="6" r="1.1" fill="currentColor" stroke="none"/>
+    <circle cx="4.3" cy="12" r="1.1" fill="currentColor" stroke="none"/>
+    <circle cx="4.3" cy="18" r="1.1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="ico-pagenum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 3h9l4 4v13a1 1 0 01-1 1H6a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M15 3v4h4"/>
+    <path d="M8 12.2h5M8 15.4h3.3"/>
+    <circle cx="17" cy="17.3" r="3.2" fill="var(--surface,#fff)" stroke="currentColor" stroke-width="1.5"/>
+    <text x="15.5" y="18.5" font-size="3.4" font-weight="700" fill="currentColor" stroke="none" font-family="Arial, sans-serif">12</text>
+  </symbol>
+  <symbol id="ico-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 3h8l4 4v6.3"/><path d="M14 3v4h4"/>
+    <path d="M6 3a1 1 0 00-1 1v16a1 1 0 001 1h6.3"/>
+    <path d="M19.6 13.6a1.7 1.7 0 012.4 2.4L15.3 22l-3.1.7.7-3.1 6.7-5.9z"/>
+  </symbol>
+  <symbol id="ico-watermark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="4" width="16" height="16" rx="2.4"/>
+    <path d="M12 8.2c1.7 1.9 2.5 3.3 2.5 4.6a2.5 2.5 0 01-5 0c0-1.3.8-2.7 2.5-4.6z"/>
+  </symbol>
+  <symbol id="ico-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V7.2a4 4 0 018 0v3.3"/>
+    <path d="M12 14.3v2.6"/><circle cx="12" cy="14.3" r="1.1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="ico-unlock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V7.2a4 4 0 017.6-1.8"/>
+    <path d="M12 14.3v2.6"/><circle cx="12" cy="14.3" r="1.1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="ico-compress" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 3v4a2 2 0 01-2 2H3"/><path d="M15 3v4a2 2 0 002 2h4"/>
+    <path d="M9 21v-4a2 2 0 00-2-2H3"/><path d="M15 21v-4a2 2 0 012-2h4"/>
+  </symbol>
+  <symbol id="ico-crop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 2v13a2 2 0 002 2h13"/><path d="M17 22V9a2 2 0 00-2-2H2"/>
+    <rect x="5.2" y="16.2" width="3.6" height="3.6" rx=".7" fill="currentColor" stroke="none"/>
+    <rect x="15.2" y="4.2" width="3.6" height="3.6" rx=".7" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="ico-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3l8 3.2v5.3c0 5-3.4 9-8 10.5-4.6-1.5-8-5.5-8-10.5V6.2L12 3z"/>
+    <path d="M8.6 12.1l2.3 2.3 4.5-4.7"/>
+  </symbol>
+  <symbol id="ico-redact" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 6h16M4 18h13"/>
+    <rect x="4" y="9.2" width="16" height="5.6" rx="1.1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <!-- Editor toolbar icons -->
+  <symbol id="ico-cursor" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <path d="M4.5 3.5l6.3 16.2 2-6.5 6.5-2z"/>
+  </symbol>
+  <symbol id="ico-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 6.2V4.3h14v1.9"/><path d="M12 4.3V19"/><path d="M9 19h6"/>
+  </symbol>
+  <symbol id="ico-textedit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 6.5V4.5h13v2"/><path d="M9.5 4.5V15"/><path d="M7 15h5"/>
+    <path d="M18.6 12.6a1.6 1.6 0 012.3 2.3L15 20.8l-3 .7.7-3 5.9-5.9z"/>
+  </symbol>
+  <symbol id="ico-page-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M13 3v5h5"/><path d="M12 12v6M9 15h6"/>
+  </symbol>
+  <symbol id="ico-page-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M13 3v5h5"/><path d="M9 15h6"/>
+  </symbol>
+  <symbol id="ico-highlight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.7 3.4l6 6-9.2 9.2-6.6 1.4 1.4-6.6 8.4-10z"/>
+    <path d="M3 21l2.4-5.6L9 19l-6 2z" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="ico-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16.7 3.3a2.1 2.1 0 013 3L8.1 17.9l-4.6 1.5 1.5-4.6L16.7 3.3z"/>
+    <path d="M14.6 5.4l3 3"/>
+  </symbol>
+  <symbol id="ico-eraser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 20H8.4L4 15.6a1.5 1.5 0 010-2.1l8-8a1.5 1.5 0 012.1 0l6 6a1.5 1.5 0 010 2.1L14.8 19"/>
+    <path d="M9 12.4l5.6 5.6"/>
+  </symbol>
+  <symbol id="ico-pen-nib" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 20l3-1 10-10-2-2L5 17l-1 3z"/><path d="M15 6l2-2 3 3-2 2"/>
+    <circle cx="6.3" cy="17.7" r="1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="ico-undo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 8h10.5a5.5 5.5 0 010 11H10"/><path d="M4 8l4-4M4 8l4 4"/>
+  </symbol>
+  <symbol id="ico-redo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 8H9.5a5.5 5.5 0 000 11H14"/><path d="M20 8l-4-4M20 8l-4 4"/>
+  </symbol>
+  <symbol id="ico-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 7h14"/><path d="M9 7V4.6a1 1 0 011-1h4a1 1 0 011 1V7"/>
+    <path d="M7 7l1 13a1 1 0 001 1h6a1 1 0 001-1l1-13"/><path d="M10.5 11v6M13.5 11v6"/>
+  </symbol>
+  <symbol id="ico-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3v11.3"/><path d="M8 10.8l4 4 4-4"/>
+    <path d="M5 18.3h14v2a1 1 0 01-1 1H6a1 1 0 01-1-1v-2z"/>
+  </symbol>
+  <symbol id="ico-save-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3.5h10l4 4V19a1.5 1.5 0 01-1.5 1.5h-13A1.5 1.5 0 013 19V5a1.5 1.5 0 011.5-1.5z"/>
+    <path d="M8 3.5V8h6V3.5"/><rect x="7.4" y="12.4" width="9.2" height="6" rx="1"/>
+  </symbol>
+  <symbol id="ico-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="2.8"/>
+  </symbol>
+  <symbol id="ico-file-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M13 3v5h5"/>
+    <path d="M12 12.5v5M9.5 15h5"/>
+  </symbol>
+  <symbol id="ico-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3l9 4.7-9 4.7-9-4.7L12 3z"/><path d="M3 12.7l9 4.7 9-4.7"/><path d="M3 17.3l9 4.7 9-4.7"/>
+  </symbol>
+</svg>
+
+<div class="layout">
+
+  <!-- ═══ SIDEBAR ═══ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <a href="#/" class="sidebar-brand">
+        <img src="assets/images/logo.png" alt="شعار" class="logo-light-only" />
+        <img src="assets/images/logo-white.png" alt="شعار" class="logo-dark-only" />
+        <div class="sidebar-brand-text">
+          <span class="sidebar-brand-title" data-i18n="brand.title">DWE</span>
+          <span class="sidebar-brand-sub" data-i18n="brand.sub">PDF</span>
+        </div>
+      </a>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#/" class="nav-item active" data-tool="home">
+        <span class="nav-icon"><svg><use href="#ico-home"/></svg></span>
+        <span class="nav-label" data-i18n="nav.home">الرئيسية</span>
+      </a>
+
+      <div class="nav-category">
+        <button class="nav-cat-btn" data-on-click="h1"><span data-i18n="cat.organize">تنظيم</span> <span class="cat-arrow">▾</span></button>
+        <div class="nav-cat-items">
+          <a href="#/merge"         class="nav-item" data-tool="merge">
+            <span class="nav-icon" style="--ic:#f36f2b"><svg><use href="#ico-merge"/></svg></span><span class="nav-label" data-i18n="nav.merge">دمج PDF</span></a>
+          <a href="#/split"         class="nav-item" data-tool="split">
+            <span class="nav-icon" style="--ic:#2563eb"><svg><use href="#ico-split"/></svg></span><span class="nav-label" data-i18n="nav.split">تقسيم PDF</span></a>
+          <a href="#/rotate"        class="nav-item" data-tool="rotate">
+            <span class="nav-icon" style="--ic:#059669"><svg><use href="#ico-rotate"/></svg></span><span class="nav-label" data-i18n="nav.rotate">تدوير PDF</span></a>
+          <a href="#/delete-pages"  class="nav-item" data-tool="delete-pages">
+            <span class="nav-icon" style="--ic:#dc2626"><svg><use href="#ico-delete"/></svg></span><span class="nav-label" data-i18n="nav.delete">حذف صفحات</span></a>
+          <a href="#/extract-pages" class="nav-item" data-tool="extract-pages">
+            <span class="nav-icon" style="--ic:#7c3aed"><svg><use href="#ico-extract"/></svg></span><span class="nav-label" data-i18n="nav.extract">استخراج صفحات</span></a>
+          <a href="#/reorder-pages" class="nav-item" data-tool="reorder-pages">
+            <span class="nav-icon" style="--ic:#0891b2"><svg><use href="#ico-reorder"/></svg></span><span class="nav-label" data-i18n="nav.reorder">إعادة الترتيب</span></a>
+          <a href="#/page-numbers"  class="nav-item" data-tool="page-numbers">
+            <span class="nav-icon" style="--ic:#ca8a04"><svg><use href="#ico-pagenum"/></svg></span><span class="nav-label" data-i18n="nav.pagenum">ترقيم الصفحات</span></a>
+        </div>
+      </div>
+
+      <div class="nav-category">
+        <button class="nav-cat-btn" data-on-click="h1"><span data-i18n="cat.edit">تحرير</span> <span class="cat-arrow">▾</span></button>
+        <div class="nav-cat-items">
+          <a href="#/edit"      class="nav-item" data-tool="edit">
+            <span class="nav-icon" style="--ic:#db2777"><svg><use href="#ico-edit"/></svg></span><span class="nav-label" data-i18n="nav.edit">تحرير PDF</span></a>
+          <a href="#/watermark" class="nav-item" data-tool="watermark">
+            <span class="nav-icon" style="--ic:#4f46e5"><svg><use href="#ico-watermark"/></svg></span><span class="nav-label" data-i18n="nav.watermark">علامة مائية</span></a>
+          <a href="#/protect"   class="nav-item" data-tool="protect">
+            <span class="nav-icon" style="--ic:#14222b"><svg><use href="#ico-lock"/></svg></span><span class="nav-label" data-i18n="nav.protect">حماية PDF</span></a>
+          <a href="#/unlock"    class="nav-item" data-tool="unlock">
+            <span class="nav-icon" style="--ic:#ea580c"><svg><use href="#ico-unlock"/></svg></span><span class="nav-label" data-i18n="nav.unlock">فك الحماية</span></a>
+          <a href="#/compress"  class="nav-item" data-tool="compress">
+            <span class="nav-icon" style="--ic:#0d9488"><svg><use href="#ico-compress"/></svg></span><span class="nav-label" data-i18n="nav.compress">ضغط PDF</span></a>
+          <a href="#/crop"      class="nav-item" data-tool="crop">
+            <span class="nav-icon" style="--ic:#9333ea"><svg><use href="#ico-crop"/></svg></span><span class="nav-label" data-i18n="nav.crop">قص PDF</span></a>
+        </div>
+      </div>
+
+    </nav>
+    <div class="sidebar-brandfoot" aria-hidden="false">
+      <span class="sbf-ar">دار وإعمار</span>
+      <span class="sbf-en">DAR WA EMAAR</span>
+      <span class="sbf-note" data-i18n="brand.note">تعمل الملفات على جهازك فقط</span>
+    </div>
+  </aside>
+
+  <!-- ═══ MAIN ═══ -->
+  <div class="main-wrapper">
+    <header class="top-bar">
+      <button class="hamburger" data-on-click="h2">
+        <svg width="20" height="20"><use href="#ico-reorder"/></svg>
+      </button>
+      <span id="page-title" class="page-title">الرئيسية</span>
+      <button class="dark-toggle" id="lang-toggle-btn" data-on-click="h3" title="Switch language / تغيير اللغة" style="margin-right:0">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span id="lang-label">EN</span>
+      </button>
+      <button class="dark-toggle" id="dark-toggle-btn" data-on-click="h4" title="تبديل الوضع المظلم">
+        <svg id="dark-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <span id="dark-label">مظلم</span>
+      </button>
+    </header>
+
+    <main class="main-content">
+
+      <!-- ── HOME ── -->
+      <section id="tool-home" class="tool-section">
+        <div class="hero">
+          <img src="assets/images/logo.png" alt="شعار" class="hero-logo logo-light-only" />
+          <img src="assets/images/logo-white.png" alt="شعار" class="hero-logo logo-dark-only" />
+          <h1 class="hero-title" data-i18n="home.title">DWE PDF</h1>
+          <span class="hero-rule" aria-hidden="true"></span>
+          <p class="hero-sub" data-i18n="home.sub">جميع أدوات PDF التي تحتاجها — تعمل مباشرة في متصفحك بدون إنترنت</p>
+          <div class="dropzone" id="home-dropzone"
+            data-on-click="h5"
+            data-on-dragover="h6"
+            data-on-dragleave="h7"
+            data-on-drop="h8">
+            <div class="dropzone-icon"><svg width="32" height="32"><use href="#ico-file-plus"/></svg></div>
+            <h2 data-i18n="home.drop">اسحب وأسقط ملف PDF للتحرير المباشر</h2>
+            <p data-i18n="home.dropOr">أو اضغط لاختيار ملف من جهازك</p>
+            <button class="btn btn-primary" style="margin-top:12px">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> <span data-i18n="home.dropBtn">اختيار ملف PDF</span>
+            </button>
+            <p class="dropzone-hint" data-i18n="home.dropHint">نص · توقيع · تظليل · رسم · وأكثر</p>
+          </div>
+          <button class="btn btn-outline home-newdoc" data-on-click="h9">
+            <svg width="16" height="16"><use href="#ico-page-plus"/></svg> <span>أو ابدأ بمستند جديد فارغ</span>
+          </button>
+          <input type="file" id="home-file" accept="application/pdf" class="hidden" data-on-change="h10" />
+        </div>
+        <div class="steps-strip" aria-label="steps">
+          <div class="step"><span class="step-n">1</span><span class="step-t" data-i18n="home.step1">اختر ملفك</span></div>
+          <div class="step"><span class="step-n">2</span><span class="step-t" data-i18n="home.step2">اختر الأداة</span></div>
+          <div class="step"><span class="step-n">3</span><span class="step-t" data-i18n="home.step3">نزّل النتيجة</span></div>
+        </div>
+        <div class="section-label"><span class="sl-a" data-i18n="home.allA">أدوات</span> <span class="sl-b" data-i18n="home.allB">سريعة</span></div>
+        <div class="tools-grid">
+          <a href="#/merge"         class="tool-card"><span class="tc-icon" style="--ic:#f36f2b"><svg><use href="#ico-merge"/></svg></span><span data-i18n="tc.merge">دمج PDF</span></a>
+          <a href="#/split"         class="tool-card"><span class="tc-icon" style="--ic:#2563eb"><svg><use href="#ico-split"/></svg></span><span data-i18n="tc.split">تقسيم PDF</span></a>
+          <a href="#/compress"      class="tool-card"><span class="tc-icon" style="--ic:#0d9488"><svg><use href="#ico-compress"/></svg></span><span data-i18n="tc.compress">ضغط PDF</span></a>
+          <a href="#/rotate"        class="tool-card"><span class="tc-icon" style="--ic:#059669"><svg><use href="#ico-rotate"/></svg></span><span data-i18n="tc.rotate">تدوير PDF</span></a>
+          <a href="#/watermark"     class="tool-card"><span class="tc-icon" style="--ic:#4f46e5"><svg><use href="#ico-watermark"/></svg></span><span data-i18n="tc.watermark">علامة مائية</span></a>
+          <a href="#/protect"       class="tool-card"><span class="tc-icon" style="--ic:#14222b"><svg><use href="#ico-lock"/></svg></span><span data-i18n="tc.protect">حماية PDF</span></a>
+          <a href="#/crop"          class="tool-card"><span class="tc-icon" style="--ic:#9333ea"><svg><use href="#ico-crop"/></svg></span><span data-i18n="tc.crop">قص PDF</span></a>
+        </div>
+      </section>
+
+      <!-- ── MERGE ── -->
+      <section id="tool-merge" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#f36f2b"><svg><use href="#ico-merge"/></svg></div>
+          <div><h2 data-i18n="merge.title">دمج ملفات PDF</h2><p data-i18n="merge.desc">ادمج عدة ملفات PDF في ملف واحد بالترتيب الذي تريده</p></div>
+        </div>
+        <div class="upload-area" id="merge-drop"
+          data-on-click="h11"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h12">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-merge"/></svg></div>
+          <p class="ua-title" data-i18n="upload.drag">اسحب ملفات PDF هنا</p>
+          <p class="ua-sub"><span data-i18n="upload.multi">أو اضغط للاختيار — يمكن اختيار أكثر من ملف</span></p>
+        </div>
+        <input type="file" id="merge-files" multiple accept="application/pdf" class="hidden" data-on-change="h13" />
+        <div id="merge-list" class="file-list"></div>
+        <div class="tool-actions" id="merge-actions" style="display:none">
+          <button class="btn btn-primary" data-on-click="h14">
+            <svg width="16" height="16"><use href="#ico-merge"/></svg> <span data-i18n="btn.merge">دمج الملفات</span>
+          </button>
+          <button class="btn btn-outline" data-on-click="h15">
+            <svg width="16" height="16"><use href="#ico-trash"/></svg> <span data-i18n="btn.clearAll">مسح الكل</span>
+          </button>
+        </div>
+        <div id="merge-progress" class="progress-wrap hidden">
+          <div class="progress-bar"><div class="progress-fill" id="merge-progress-fill"></div></div>
+          <span id="merge-progress-text" class="progress-label"></span>
+        </div>
+      </section>
+
+      <!-- ── SPLIT ── -->
+      <section id="tool-split" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#2563eb"><svg><use href="#ico-split"/></svg></div>
+          <div><h2 data-i18n="split.title">تقسيم PDF</h2><p data-i18n="split.desc">قسّم ملف PDF إلى أجزاء منفصلة بطرق متعددة</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h16"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h17">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-split"/></svg></div>
+          <p class="ua-title" data-i18n="upload.drag">اسحب ملف PDF هنا</p>
+          <p class="ua-sub"><span data-i18n="upload.or">أو اضغط للاختيار</span></p>
+        </div>
+        <input type="file" id="split-file" accept="application/pdf" class="hidden" data-on-change="h18" />
+        <div id="split-ui" class="tool-form hidden">
+          <div id="split-preview" class="preview-panel"></div>
+          <div class="form-row">
+            <label data-i18n="lbl.splitMode">طريقة التقسيم</label>
+            <select id="split-mode" class="form-input" data-on-change="h19">
+              <option value="all" data-i18n="opt.split.all">كل صفحة في ملف منفصل</option>
+              <option value="range" data-i18n="opt.split.range">نطاقات محددة (مثال: 1-3, 4-6)</option>
+              <option value="every" data-i18n="opt.split.every">كل N صفحات</option>
+            </select>
+          </div>
+          <div id="split-range-row" class="form-row hidden">
+            <label data-i18n="lbl.splitRange">النطاقات</label>
+            <input id="split-range" type="text" placeholder="مثال: 1-3, 4-5, 6" class="form-input" dir="ltr" />
+          </div>
+          <div id="split-every-row" class="form-row hidden">
+            <label data-i18n="lbl.splitEvery">كل كم صفحة</label>
+            <input id="split-every-n" type="number" value="2" min="1" class="form-input" style="width:90px" />
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h20">
+              <svg width="16" height="16"><use href="#ico-split"/></svg> <span data-i18n="btn.split">تقسيم الملف</span>
+            </button>
+            <button class="btn btn-outline" data-on-click="h21">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> <span data-i18n="btn.anotherFile">ملف آخر</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── ROTATE ── -->
+      <section id="tool-rotate" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#059669"><svg><use href="#ico-rotate"/></svg></div>
+          <div><h2 data-i18n="rotate.title">تدوير PDF</h2><p data-i18n="rotate.desc">دوّر صفحات ملف PDF بأي زاوية</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h22"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h23">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-rotate"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="rotate-file" accept="application/pdf" class="hidden" data-on-change="h24" />
+        <div id="rotate-ui" class="tool-form hidden">
+          <div id="rotate-preview" class="preview-panel"></div>
+          <div class="form-row">
+            <label>زاوية الدوران <span style="font-size:11px;color:#64748b;font-weight:400">(المعاينة تتحدث قبل الحفظ)</span></label>
+            <div class="btn-group">
+              <button class="btn btn-outline rotate-btn" data-on-click="h25">
+                <svg width="16" height="16"><use href="#ico-rotate"/></svg> 90° يميناً
+              </button>
+              <button class="btn btn-outline rotate-btn" data-on-click="h26">180°</button>
+              <button class="btn btn-outline rotate-btn" data-on-click="h27">
+                <svg width="16" height="16" style="transform:scaleX(-1)"><use href="#ico-rotate"/></svg> 90° يساراً
+              </button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label>تطبيق على</label>
+            <select id="rotate-scope" class="form-input">
+              <option value="all">كل الصفحات</option>
+              <option value="odd">الصفحات الفردية فقط</option>
+              <option value="even">الصفحات الزوجية فقط</option>
+            </select>
+          </div>
+          <div class="tool-actions">
+            <button id="rotate-apply-btn" class="btn btn-primary" data-on-click="h28">
+              <svg width="16" height="16"><use href="#ico-download"/></svg> تطبيق وحفظ
+            </button>
+            <button class="btn btn-outline" data-on-click="h29">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> ملف آخر
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── DELETE PAGES ── -->
+      <section id="tool-delete-pages" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#dc2626"><svg><use href="#ico-delete"/></svg></div>
+          <div><h2>حذف صفحات</h2><p>احذف صفحات محددة من ملف PDF</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h30"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h31">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-delete"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="del-file" accept="application/pdf" class="hidden" data-on-change="h32" />
+        <div id="del-ui" class="tool-form hidden">
+          <div id="del-preview" class="preview-panel"></div>
+          <div id="del-thumbs" class="thumb-grid" style="margin-bottom:12px"></div>
+          <div class="form-row">
+            <label><span data-i18n="del.pages.lbl">أرقام الصفحات للحذف</span> <span style="font-size:11px;color:#64748b;font-weight:400">(تُحدَّث تلقائياً عند الضغط على الصور)</span></label>
+            <input id="del-pages" type="text" placeholder="مثال: 1, 3, 5-7" class="form-input" dir="ltr" />
+          </div>
+          <p id="del-total" class="info-badge"></p>
+          <div class="tool-actions">
+            <button class="btn btn-primary btn-danger-action" data-on-click="h33">
+              <svg width="16" height="16"><use href="#ico-delete"/></svg> حذف الصفحات
+            </button>
+            <button class="btn btn-outline" data-on-click="h34">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> ملف آخر
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── EXTRACT PAGES ── -->
+      <section id="tool-extract-pages" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#7c3aed"><svg><use href="#ico-extract"/></svg></div>
+          <div><h2>استخراج صفحات</h2><p>استخرج صفحات محددة كملف PDF جديد</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h35"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h36">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-extract"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="ext-file" accept="application/pdf" class="hidden" data-on-change="h37" />
+        <div id="ext-ui" class="tool-form hidden">
+          <div id="ext-preview" class="preview-panel"></div>
+          <div id="ext-thumbs" class="thumb-grid"></div>
+          <div class="form-row">
+            <label data-i18n="ext.pages.lbl">أرقام الصفحات للاستخراج</label>
+            <input id="ext-pages" type="text" placeholder="مثال: 1, 3, 5-7" class="form-input" dir="ltr" />
+          </div>
+          <p id="ext-total" class="info-badge"></p>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h38">
+              <svg width="16" height="16"><use href="#ico-extract"/></svg> استخراج الصفحات
+            </button>
+            <button class="btn btn-outline" data-on-click="h39">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> ملف آخر
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── REORDER PAGES ── -->
+      <section id="tool-reorder-pages" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#0891b2"><svg><use href="#ico-reorder"/></svg></div>
+          <div><h2 data-i18n="reorder.title">إعادة ترتيب الصفحات</h2><p data-i18n="reorder.desc">رتّب صفحات PDF بالسحب والإفلات</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h40"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h41">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-reorder"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="reorder-file" accept="application/pdf" class="hidden" data-on-change="h42" />
+        <div id="reorder-ui" class="tool-form hidden">
+          <div id="reorder-preview" class="preview-panel"></div>
+          <p class="info-badge" style="margin-bottom:12px" data-i18n="reorder.hint">اسحب البطاقات لتغيير الترتيب — تظهر جميع صفحات الملف أدناه</p>
+          <div id="reorder-thumbs" class="thumb-grid" data-on-dragover="h43"></div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h44">
+              <svg width="16" height="16"><use href="#ico-save-file"/></svg> حفظ الترتيب الجديد
+            </button>
+            <button class="btn btn-outline" data-on-click="h45">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> ملف آخر
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── PAGE NUMBERS ── -->
+      <section id="tool-page-numbers" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#ca8a04"><svg><use href="#ico-pagenum"/></svg></div>
+          <div><h2 data-i18n="pn.title">ترقيم الصفحات</h2><p data-i18n="pn.desc">أضف أرقام صفحات تلقائية لملف PDF</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h46"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h47">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-pagenum"/></svg></div>
+          <p class="ua-title" data-i18n="upload.drag">اسحب ملف PDF هنا</p>
+          <p class="ua-sub"><span data-i18n="upload.or">أو اضغط للاختيار</span></p>
+        </div>
+        <input type="file" id="pn-file" accept="application/pdf" class="hidden" data-on-change="h48" />
+        <div id="pn-ui" class="tool-form hidden">
+          <div id="pn-preview" class="preview-panel"></div>
+          <div class="form-row">
+            <label data-i18n="lbl.pnPos">الموضع</label>
+            <select id="pn-pos" class="form-input" data-on-change="h49">
+              <option value="bottom-center" data-i18n="opt.pn.bc">أسفل — وسط</option>
+              <option value="bottom-right" data-i18n="opt.pn.br">أسفل — يمين</option>
+              <option value="bottom-left" data-i18n="opt.pn.bl">أسفل — يسار</option>
+              <option value="top-center" data-i18n="opt.pn.tc">أعلى — وسط</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label data-i18n="lbl.pnPrefix">بادئة</label>
+            <input id="pn-prefix" type="text" placeholder='مثال: صفحة ' class="form-input" style="width:160px" data-on-input="h49" />
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h50">
+              <svg width="16" height="16"><use href="#ico-pagenum"/></svg> <span data-i18n="btn.pagenum">إضافة الترقيم</span>
+            </button>
+            <button class="btn btn-outline" data-on-click="h51">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> <span data-i18n="btn.anotherFile">ملف آخر</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── EDIT ── -->
+      <section id="tool-edit" class="tool-section" style="max-width:1100px">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#db2777"><svg><use href="#ico-edit"/></svg></div>
+          <div><h2 data-i18n="edit.title">تحرير PDF</h2><p data-i18n="edit.desc">أضف نصوصاً وتوقيعاً وتظليلاً ورسوماً على الملف</p></div>
+        </div>
+        <div id="edit-drop-area">
+          <div class="upload-area"
+            data-on-click="h52"
+            data-on-dragover="h6"
+            data-on-dragleave="h7"
+            data-on-drop="h53">
+            <div class="ua-icon"><svg width="28" height="28"><use href="#ico-edit"/></svg></div>
+            <p class="ua-title">اسحب ملف PDF هنا</p>
+            <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+          </div>
+          <input type="file" id="edit-file" accept="application/pdf" class="hidden" data-on-change="h54" />
+          <div style="text-align:center;margin-top:12px">
+            <button class="btn btn-outline" data-on-click="h9">
+              <svg width="16" height="16"><use href="#ico-page-plus"/></svg> <span>مستند جديد فارغ</span>
+            </button>
+          </div>
+        </div>
+        <div id="edit-ui" class="hidden">
+          <div class="editor-toolbar">
+            <div class="tb-group tb-tools" role="group" aria-label="الأدوات">
+            <button class="tool-btn active" id="btn-select"    data-on-click="h55"    title="تحديد وتحريك (V)">
+              <svg width="18" height="18"><use href="#ico-cursor"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-text"      data-on-click="h56"      title="إضافة نص (T)">
+              <svg width="18" height="18"><use href="#ico-text"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-edittext" data-on-click="h57" title="تحرير النص الموجود في الملف (X)">
+              <svg width="18" height="18"><use href="#ico-textedit"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-highlight" data-on-click="h58" title="تظليل (H)">
+              <svg width="18" height="18"><use href="#ico-highlight"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-redact" data-on-click="h59" title="تنقيح: حذف نهائي للمحتوى من الملف (R)">
+              <svg width="18" height="18"><use href="#ico-redact"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-draw"      data-on-click="h60"      title="رسم حر (D)">
+              <svg width="18" height="18"><use href="#ico-pencil"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-eraser"    data-on-click="h61"    title="ممحاة (E)">
+              <svg width="18" height="18"><use href="#ico-eraser"/></svg>
+            </button>
+            <button class="tool-btn" id="btn-signature" data-on-click="h62"          title="توقيع">
+              <svg width="18" height="18"><use href="#ico-pen-nib"/></svg>
+            </button>
+              <span class="tool-chip" id="edit-tool-label" aria-live="polite">تحديد وتحريك</span>
+            </div>
+            <div class="tb-group hidden" id="tb-textmode" role="group" aria-label="نطاق التحديد">
+              <button class="tool-btn tb-txt active" data-g="block" data-on-click="h63" title="النقر يحدد الفقرة كاملة">فقرة</button>
+              <button class="tool-btn tb-txt" data-g="line" data-on-click="h64" title="النقر يحدد سطراً واحداً">سطر</button>
+              <span class="tool-chip">أو اسحب مربعاً لتحديد منطقة</span>
+            </div>
+            <div class="tb-group hidden" id="tb-redact" role="group" aria-label="التنقيح">
+              <input type="text" id="redact-q" class="form-input" style="width:150px;height:30px;padding:2px 8px" placeholder="ابحث عن نص لتنقيحه" />
+              <button class="tool-btn tb-txt" id="redact-go" title="يحدد كل مقطع نصي يحوي العبارة في كل الصفحات">تحديد الكل</button>
+              <span class="tool-chip" title="الصفحة المنقّحة تتحول إلى صورة ويُحذف نصها الأصلي نهائياً">اسحب مربعاً — الصفحة تُحوَّل لصورة عند الحفظ</span>
+            </div>
+            <div class="tb-group" role="group" aria-label="التراجع">
+            <button class="tool-btn" data-on-click="h65" title="تراجع (Ctrl+Z)">
+              <svg width="18" height="18"><use href="#ico-undo"/></svg>
+            </button>
+            <button class="tool-btn" data-on-click="h66" title="إعادة (Ctrl+Y)">
+              <svg width="18" height="18"><use href="#ico-redo"/></svg>
+            </button>
+            </div>
+            <div class="tb-group tb-style" role="group" aria-label="التنسيق">
+            <div class="color-wrap" title="اللون">
+              <input type="color" id="edit-color" value="#1a56db" data-on-change="h67" />
+            </div>
+            <div class="font-size-wrap">
+              <label style="font-size:11px;color:#64748b">حجم</label>
+              <input type="number" id="edit-font-size" value="18" min="4" max="400"
+                class="form-input" style="width:58px;padding:4px 6px"
+                data-on-change="h68" />
+            </div>
+            <div class="font-family-wrap" title="نوع الخط">
+              <label style="font-size:11px;color:#64748b">خط</label>
+              <select id="edit-font-family" class="form-input" style="padding:4px 6px;max-width:140px" data-on-change="h69">
+                <option value="'Segoe UI',Tahoma,Arial,sans-serif">Segoe UI (افتراضي)</option>
+                <option value="'Cairo',sans-serif">Cairo (هوية DWE)</option>
+                <option value="'TheSansArab Bold','Cairo',sans-serif">TheSansArab Bold</option>
+                <option value="Arial,sans-serif">Arial</option>
+                <option value="'Times New Roman',Times,serif">Times New Roman</option>
+                <option value="'Courier New',Courier,monospace">Courier New</option>
+                <option value="Georgia,serif">Georgia</option>
+                <option value="Verdana,sans-serif">Verdana</option>
+                <option value="Tahoma,sans-serif">Tahoma</option>
+                <option value="Impact,Charcoal,sans-serif">Impact</option>
+                <option value="'Trebuchet MS',Helvetica,sans-serif">Trebuchet MS</option>
+                <option value="'Comic Sans MS',cursive">Comic Sans</option>
+                <option value="__custom__">+ تحميل خط مخصص (.ttf/.otf)</option>
+              </select>
+              <input type="file" id="edit-font-upload" accept=".ttf,.otf,.woff,.woff2" class="hidden" data-on-change="h70" />
+            </div>
+            <button class="tool-btn tb-txt" id="btn-bold" data-on-click="h71" title="غامق"><b>B</b></button>
+            <button class="tool-btn tb-txt" id="btn-italic" data-on-click="h72" title="مائل"><em>I</em></button>
+            <button class="tool-btn tb-txt" id="btn-underline" data-on-click="h73" title="تسطير"><u>U</u></button>
+            <button class="tool-btn tb-txt" id="btn-al-left" data-on-click="h74" title="محاذاة لليسار"><svg width="15" height="15" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6H17M3 11H12M3 16H17"/></svg></button>
+            <button class="tool-btn tb-txt" id="btn-al-center" data-on-click="h75" title="توسيط"><svg width="15" height="15" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6H17M6 11H14M3 16H17"/></svg></button>
+            <button class="tool-btn tb-txt" id="btn-al-right" data-on-click="h76" title="محاذاة لليمين"><svg width="15" height="15" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6H17M8 11H17M3 16H17"/></svg></button>
+            </div>
+            <div class="tb-group tb-actions" role="group" aria-label="الإجراءات">
+            <button class="tool-btn" data-on-click="h77" title="إضافة صفحة فارغة في النهاية"><svg width="18" height="18"><use href="#ico-page-plus"/></svg></button>
+            <button class="tool-btn" data-on-click="h78" title="حذف الصفحة الحالية"><svg width="18" height="18"><use href="#ico-page-minus"/></svg></button>
+            <button class="tool-btn tool-btn-danger" id="btn-delete-sel" data-on-click="h79" title="حذف العنصر المحدد">
+              <svg width="18" height="18"><use href="#ico-delete"/></svg>
+              <span data-i18n="editor.delete" style="font-size:11px;margin-right:4px">حذف المحدد</span>
+            </button>
+            <button class="tool-btn" data-on-click="h80" title="تنزيل سجل تشخيصي (لإرساله عند وجود مشكلة موضع)" style="opacity:.55">
+              <svg width="16" height="16"><use href="#ico-eye"/></svg>
+            </button>
+            <button class="btn btn-primary btn-sm" data-on-click="h81" style="margin-right:auto">
+              <svg width="16" height="16"><use href="#ico-download"/></svg> <span data-i18n="editor.export">تنزيل PDF</span>
+            </button>
+          </div>
+          </div>
+          <div class="editor-body">
+            <div id="edit-canvas-area" class="edit-canvas-area" dir="ltr" lang="en">
+              <div class="edit-page-wrap" id="edit-page-wrap">
+                <canvas id="edit-main-canvas"></canvas>
+                <canvas id="edit-ann-canvas" style="position:absolute;top:0;left:0"></canvas>
+                <div id="edit-overlays" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none"></div>
+              </div>
+            </div>
+            <div id="edit-thumbs" class="edit-thumbs" dir="ltr"></div>
+            <div id="edit-layers" class="edit-layers">
+              <div class="edit-layers-title" data-i18n="editor.layers">
+                <svg width="14" height="14"><use href="#ico-layers"/></svg>
+                <span>العناصر المُضافة</span>
+              </div>
+              <div id="edit-layers-list" class="edit-layers-list">
+                <div class="edit-layers-empty">لا توجد عناصر مضافة بعد</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Modal -->
+        <div id="sign-modal" class="modal hidden">
+          <div class="modal-box">
+            <div class="modal-header">
+              <h3><svg width="16" height="16"><use href="#ico-pen-nib"/></svg> إضافة توقيع</h3>
+              <button class="modal-close" data-on-click="h82">✕</button>
+            </div>
+            <div class="tab-bar">
+              <button class="tab active" data-on-click="h83">رسم التوقيع</button>
+              <button class="tab" data-on-click="h84">رفع صورة توقيع</button>
+            </div>
+            <div id="sign-draw-area">
+              <p style="font-size:12px;color:#64748b;margin-bottom:8px">ارسم توقيعك في المساحة أدناه</p>
+              <canvas id="sign-canvas" width="960" height="320" style="border:2px dashed #cbd5e1;border-radius:8px;cursor:crosshair;width:100%;touch-action:none"></canvas>
+            </div>
+            <div id="sign-upload-area" class="hidden">
+              <div class="upload-area" data-on-click="h85" style="min-height:140px;margin-top:0">
+                <div class="ua-icon"><svg width="22" height="22"><use href="#ico-pen-nib"/></svg></div>
+                <p class="ua-sub">اضغط لرفع صورة التوقيع (PNG شفاف أفضل)</p>
+              </div>
+              <input type="file" id="sign-img-input" accept="image/*" class="hidden" data-on-change="h86" />
+              <img id="sign-preview-img" class="hidden" style="max-height:140px;margin:8px auto;display:block;border-radius:4px" />
+            </div>
+            <div class="modal-actions">
+              <button class="btn btn-primary" data-on-click="h87">
+                <svg width="16" height="16"><use href="#ico-pen-nib"/></svg> إضافة التوقيع
+              </button>
+              <button class="btn btn-outline" data-on-click="h88">مسح اللوحة</button>
+              <button class="btn btn-ghost" data-on-click="h82">إلغاء</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── WATERMARK ── -->
+      <section id="tool-watermark" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#4f46e5"><svg><use href="#ico-watermark"/></svg></div>
+          <div><h2 data-i18n="wm.title">علامة مائية</h2><p data-i18n="wm.desc">أضف علامة مائية نصية على كل صفحات PDF</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h89"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h90">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-watermark"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="wm-file" accept="application/pdf" class="hidden" data-on-change="h91" />
+        <div id="wm-ui" class="tool-form hidden">
+          <div id="wm-preview" class="preview-panel"></div>
+          <div class="form-row"><label data-i18n="lbl.wmText">نص العلامة</label><input id="wm-text" type="text" value="CONFIDENTIAL" class="form-input" data-on-input="h92" /></div>
+          <div class="form-row">
+            <label data-i18n="lbl.wmOpacity">الشفافية</label>
+            <div class="slider-row">
+              <input id="wm-opacity" type="range" min="5" max="60" value="20" class="range-input"
+                data-on-input="h93" />
+              <span id="wm-opacity-val" class="range-val">20%</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <label>الزاوية</label>
+            <div class="slider-row">
+              <input id="wm-angle" type="range" min="0" max="90" value="45" class="range-input"
+                data-on-input="h94" />
+              <span id="wm-angle-val" class="range-val">45°</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <label>حجم الخط</label>
+            <div class="slider-row">
+              <input id="wm-size" type="range" min="20" max="120" value="60" class="range-input"
+                data-on-input="h95" />
+              <span id="wm-size-val" class="range-val">60</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <label>الأسلوب</label>
+            <select id="wm-mode" class="form-input" data-on-change="h92">
+              <option value="center">وسط الصفحة</option>
+              <option value="tile">متكرر في كل الصفحة</option>
+            </select>
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h96">
+              <svg width="16" height="16"><use href="#ico-watermark"/></svg> إضافة العلامة المائية
+            </button>
+            <button class="btn btn-outline" data-on-click="h97">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> ملف آخر
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── PROTECT ── -->
+      <section id="tool-protect" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#14222b"><svg><use href="#ico-lock"/></svg></div>
+          <div><h2 data-i18n="protect.title">حماية PDF بكلمة مرور</h2><p data-i18n="protect.desc">شفّر ملف PDF لمنع الفتح أو التعديل</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h98"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h99">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-lock"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="prot-file" accept="application/pdf" class="hidden" data-on-change="h100" />
+        <div id="prot-ui" class="tool-form hidden">
+          <div id="prot-preview" class="preview-panel"></div>
+          <div class="form-row">
+            <label data-i18n="lbl.protPass">كلمة مرور الفتح</label>
+            <input id="prot-pass" type="password" class="form-input" placeholder="أدخل كلمة المرور" autocomplete="new-password" />
+          </div>
+          <div class="form-row">
+            <label data-i18n="lbl.protOwner">كلمة مرور المالك (اختياري)</label>
+            <input id="prot-owner" type="password" class="form-input" placeholder="تحكم في الطباعة والتعديل" autocomplete="new-password" />
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h101">
+              <svg width="16" height="16"><use href="#ico-lock"/></svg> <span data-i18n="btn.protect">تشفير الملف</span>
+            </button>
+            <button class="btn btn-outline" data-on-click="h102">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> <span data-i18n="btn.anotherFile">ملف آخر</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── UNLOCK ── -->
+      <section id="tool-unlock" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#ea580c"><svg><use href="#ico-unlock"/></svg></div>
+          <div><h2 data-i18n="unlock.title">فك الحماية</h2><p data-i18n="unlock.desc">احذف كلمة مرور من ملف PDF محمي</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h103"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h104">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-unlock"/></svg></div>
+          <p class="ua-title" data-i18n="upload.drag">اسحب ملف PDF هنا</p>
+          <p class="ua-sub"><span data-i18n="upload.or">أو اضغط للاختيار</span></p>
+        </div>
+        <input type="file" id="unlock-file" accept="application/pdf" class="hidden" data-on-change="h105" />
+        <div id="unlock-ui" class="tool-form hidden">
+          <div id="unlock-preview" class="preview-panel"></div>
+          <div class="form-row">
+            <label data-i18n="lbl.unlockPass">كلمة المرور</label>
+            <input id="unlock-pass" type="password" class="form-input" placeholder="كلمة مرور الملف" />
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h106">
+              <svg width="16" height="16"><use href="#ico-unlock"/></svg> <span data-i18n="btn.unlock">فك الحماية</span>
+            </button>
+            <button class="btn btn-outline" data-on-click="h107">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> <span data-i18n="btn.anotherFile">ملف آخر</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── COMPRESS ── -->
+      <section id="tool-compress" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#0d9488"><svg><use href="#ico-compress"/></svg></div>
+          <div><h2 data-i18n="compress.title">ضغط PDF</h2><p data-i18n="compress.desc">قلّل حجم ملف PDF مع الحفاظ على الجودة</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h108"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h109">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-compress"/></svg></div>
+          <p class="ua-title" data-i18n="upload.drag">اسحب ملف PDF هنا</p>
+          <p class="ua-sub"><span data-i18n="upload.or">أو اضغط للاختيار</span></p>
+        </div>
+        <input type="file" id="comp-file" accept="application/pdf" class="hidden" data-on-change="h110" />
+        <div id="comp-ui" class="tool-form hidden">
+          <div id="comp-preview" class="preview-panel"></div>
+          <div class="form-row">
+            <label data-i18n="lbl.compLevel">مستوى الضغط</label>
+            <select id="comp-level" class="form-input">
+              <option value="light" data-i18n="opt.comp.light">خفيف — تقليص بسيط، جودة كاملة</option>
+              <option value="medium" selected data-i18n="opt.comp.medium">متوسط — ضغط جيد</option>
+              <option value="heavy" data-i18n="opt.comp.heavy">قوي — تقليص كبير (يحوّل لصور)</option>
+            </select>
+          </div>
+          <p id="comp-info" class="info-badge"></p>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h111">
+              <svg width="16" height="16"><use href="#ico-compress"/></svg> <span data-i18n="btn.compress">ضغط الملف وتنزيله</span>
+            </button>
+            <button class="btn btn-outline" data-on-click="h112">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> <span data-i18n="btn.anotherFile">ملف آخر</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── CROP ── -->
+      <section id="tool-crop" class="tool-section">
+        <div class="tool-header">
+          <div class="th-icon" style="--ic:#9333ea"><svg><use href="#ico-crop"/></svg></div>
+          <div><h2 data-i18n="crop.title">قص PDF</h2><p data-i18n="crop.desc">حدّد هوامش القص لتقليص كل صفحات الملف</p></div>
+        </div>
+        <div class="upload-area"
+          data-on-click="h113"
+          data-on-dragover="h6"
+          data-on-dragleave="h7"
+          data-on-drop="h114">
+          <div class="ua-icon"><svg width="28" height="28"><use href="#ico-crop"/></svg></div>
+          <p class="ua-title">اسحب ملف PDF هنا</p>
+          <p class="ua-sub">أو <strong>اضغط للاختيار</strong></p>
+        </div>
+        <input type="file" id="crop-file" accept="application/pdf" class="hidden" data-on-change="h115" />
+        <div id="crop-ui" class="tool-form hidden">
+          <p style="font-size:13px;color:#64748b;margin-bottom:10px">
+            <strong>ارسم مستطيل القص مباشرة على الصفحة</strong> — اضغط واسحب بالماوس لتحديد المنطقة
+          </p>
+          <div id="crop-canvas-wrap" dir="ltr" lang="en" style="position:relative;border:1.5px solid var(--border);border-radius:8px;overflow:hidden;cursor:crosshair;user-select:none;touch-action:none;background:#f1f5f9">
+            <canvas id="crop-main-canvas" style="display:block;width:100%"></canvas>
+            <canvas id="crop-select-canvas" style="position:absolute;top:0;left:0;width:100%;height:100%"
+              data-on-mousedown="h116"
+              data-on-mousemove="h117"
+              data-on-mouseup="h118"
+              data-on-touchstart="h119"
+              data-on-touchmove="h120"
+              data-on-touchend="h118"></canvas>
+          </div>
+          <p id="crop-info" style="font-size:12px;color:#64748b;margin-top:8px;text-align:center">ارسم مستطيلاً لتحديد منطقة القص</p>
+          <div class="tool-actions">
+            <button class="btn btn-primary" data-on-click="h121">
+              <svg width="16" height="16"><use href="#ico-crop"/></svg> تطبيق القص وتنزيل
+            </button>
+            <button class="btn btn-outline" data-on-click="h122">
+              <svg width="16" height="16"><use href="#ico-file-plus"/></svg> ملف آخر
+            </button>
+          </div>
+        </div>
+      </section>
+
+
+
+
+    </main>
+
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="toast hidden"></div>
+
+<!-- Save Dialog -->
+<div id="save-dialog" class="modal hidden">
+  <div class="modal-box" style="max-width:400px">
+    <div class="modal-header">
+      <h3><svg width="16" height="16"><use href="#ico-save-file"/></svg> حفظ الملف</h3>
+    </div>
+    <div style="padding:8px 0 16px">
+      <label style="font-size:13px;font-weight:600;display:block;margin-bottom:8px">اسم الملف</label>
+      <div style="display:flex;align-items:center;gap:8px">
+        <input id="save-filename" type="text" class="form-input" style="flex:1" dir="ltr"
+          data-on-keydown="h123" />
+        <span id="save-ext" class="ext-badge">.pdf</span>
+      </div>
+      <label id="save-extra" class="save-opt hidden">
+        <input type="checkbox" id="save-letterhead" />
+        <span><b>ترويسة دار واعمار الرسمية</b><small>تضيف الشعار وبيانات الشركة على كل صفحة</small></span>
+      </label>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-primary" data-on-click="h124">
+        <svg width="16" height="16"><use href="#ico-download"/></svg> حفظ وتنزيل
+      </button>
+      <button class="btn btn-ghost" data-on-click="h125">إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<!-- Libraries (local — see libs/) -->
+        <!-- New document modal -->
+        <div id="newdoc-modal" class="modal hidden">
+          <div class="modal-box" style="max-width:420px">
+            <div class="modal-header">
+              <h3><svg width="16" height="16"><use href="#ico-page-plus"/></svg> مستند PDF جديد</h3>
+              <button class="modal-close" data-on-click="h126">✕</button>
+            </div>
+            <div class="form-row"><label>حجم الصفحة</label>
+              <select id="newdoc-size" class="form-input">
+                <option value="A4">A4 (210 × 297 مم)</option><option value="A5">A5</option>
+                <option value="A3">A3</option><option value="Letter">Letter</option>
+              </select></div>
+            <div class="form-row"><label>الاتجاه</label>
+              <select id="newdoc-orient" class="form-input">
+                <option value="portrait">عمودي</option><option value="landscape">أفقي</option>
+              </select></div>
+            <div class="form-row"><label>عدد الصفحات</label>
+              <input id="newdoc-pages" type="number" min="1" max="50" value="1" class="form-input" style="width:90px" /></div>
+            <p style="font-size:12px;color:var(--text-muted);margin:4px 0 12px;line-height:1.7">بعد الإنشاء: انقر على الصفحة واكتب، أو اسحب لرسم صندوق نص بعرض محدد. يمكنك إضافة الترويسة الرسمية عند الحفظ.</p>
+            <div class="modal-actions">
+              <button class="btn btn-primary" data-on-click="h127"><svg width="16" height="16"><use href="#ico-page-plus"/></svg> إنشاء</button>
+              <button class="btn btn-ghost" data-on-click="h126">إلغاء</button>
+            </div>
+          </div>
+        </div>
+
+
+<script src="libs/pdf-lib.min.js"></script>
+<script src="libs/pdf-decrypt-lite.min.js"></script>
+<script src="libs/dwe-pdfcrypt.js"></script>
+<script src="libs/pdf.min.js"></script>
+<script src="libs/pdfjs-file-mode.js"></script>
+<script src="libs/jszip.min.js"></script>
+<script src="js/letterhead-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/editor-plus.js"></script>
+  <script src="js/handlers.js"></script>
+</body>
+</html>
